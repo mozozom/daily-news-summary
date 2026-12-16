@@ -1,319 +1,319 @@
 {
-  "lastUpdated": "2026-12-15T17:39:08.048Z",
+  "lastUpdated": "2026-12-16T10:35:42.358Z",
   "articles": [
     {
-      "id": "조선일보-1797356345841-0",
-      "title": "K브랜드 휘감은 金여사… G20서 성수동 구두·남대문 팔찌 착용",
-      "link": "https://www.chosun.com/economy/economy_general/2026/12/16/GY4DAOJTMNRTIZDBGVRWMYZWHA/",
+      "id": "조선일보-1797417340403-0",
+      "title": "‘수도권 잔류 최소화’ 2차 공공기관 지방 이전 청사진 23일 나온다",
+      "link": "https://www.chosun.com/economy/real_estate/2026/12/16/BFV7LV5SIBEJPBFD2BMYGTIIRY/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 17:06:39 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 10:07:15 +0000",
       "summary": null
     },
     {
-      "id": "한국경제신문-1797356345572-0",
-      "title": "[포토] 삼성 TV, AI 스포츠 모드 선보여",
-      "link": "https://www.hankyung.com/article/2026121520421",
+      "id": "한국경제신문-1797417340055-0",
+      "title": "\"삼성 지분 15% 달라\"…트럼프도 질책한 러트닉 무리수",
+      "link": "https://www.hankyung.com/article/2026121647627",
       "source": "한국경제신문",
       "category": "경제",
-      "publishedAt": "Wed, 16 Dec 2026 01:37:40 +0900",
+      "publishedAt": "Wed, 16 Dec 2026 18:55:55 +0900",
       "summary": null
     },
     {
-      "id": "한국경제신문-1797356345572-1",
-      "title": "'자율주행' 테슬라, 유럽 전역 달린다",
-      "link": "https://www.hankyung.com/article/2026121522141",
+      "id": "한국경제신문-1797417340055-1",
+      "title": "40대 성인 ADHD약 처방 급증…집중력 개선 목적?",
+      "link": "https://www.hankyung.com/article/2026121647147",
       "source": "한국경제신문",
       "category": "경제",
-      "publishedAt": "Wed, 16 Dec 2026 01:23:24 +0900",
+      "publishedAt": "Wed, 16 Dec 2026 18:35:58 +0900",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-1",
-      "title": "李대통령, 모두의 AI “백일 안된 아이, 하버드대 아이와 비교 안돼”",
-      "link": "https://www.chosun.com/economy/economy_general/2026/12/16/MFTGIMJQMRTDANJWGM3TKMRWGQ/",
+      "id": "한국경제신문-1797417340055-2",
+      "title": "다이소 몸집 더 커졌다…올해 매출 5조원 넘길 전망",
+      "link": "https://www.hankyung.com/article/2026121645577",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:34:22 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-3",
+      "title": "평창 달려간 한준호 \"대설 인명피해 없도록 모든 역량 집중”",
+      "link": "https://www.hankyung.com/article/2026121647537",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:32:45 +0900",
+      "summary": null
+    },
+    {
+      "id": "조선일보-1797417340403-2",
+      "title": "TSMC, 애리조나 이어 텍사스에 2나노 생산 거점 마련… 30조원 투자",
+      "link": "https://www.chosun.com/economy/tech_it/2026/12/16/GJRWIYZYME4TAMBSGVRTGZRWHA/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:46:50 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 09:24:56 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-2",
-      "title": "저출생·사별… ‘나혼자 산다’ 60대가 청년보다 많아졌다",
-      "link": "https://www.chosun.com/economy/economy_general/2026/12/16/I6D7DJO4MNB3HNTIRGT5RNOK6Q/",
+      "id": "한국경제신문-1797417340055-4",
+      "title": "삼성전자, DX부문 임원 전원 연봉 동결",
+      "link": "https://www.hankyung.com/article/2026121646401",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:22:14 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-5",
+      "title": "롯데, KAIST 손잡고 '디자인 경영' 강화",
+      "link": "https://www.hankyung.com/article/2026121646381",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:22:03 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-6",
+      "title": "포스코, 회추위 가동…차기 회장 선출 돌입",
+      "link": "https://www.hankyung.com/article/2026121646341",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:21:30 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-7",
+      "title": "[포토] 인천공항 면세구역에 벤츠 전시·편의 공간",
+      "link": "https://www.hankyung.com/article/2026121646361",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:21:08 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-8",
+      "title": "TSMC, '삼성 안방' 텍사스에 반도체공장 짓는다",
+      "link": "https://www.hankyung.com/article/2026121646411",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:20:11 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-9",
+      "title": "최태원 \"한·일 경제공동체는 미래의 보험…의료·전력망 연결부터 협력 필요\"",
+      "link": "https://www.hankyung.com/article/2026121646821",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:19:27 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-10",
+      "title": "기업들, 데이터센터 투자 속도전…'알짜 자산'도 판다",
+      "link": "https://www.hankyung.com/article/2026121646371",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:18:40 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-11",
+      "title": "\"기업가의 시간은 다르게 흘러…10~20년 뒤 보며 밀고 나가야\"",
+      "link": "https://www.hankyung.com/article/2026121646831",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:17:09 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-12",
+      "title": "강의부터 술친구까지…주제·격식 안 가리는 '소통왕'",
+      "link": "https://www.hankyung.com/article/2026121646861",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:16:25 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-13",
+      "title": "가격 100배 뛰어도 어쩔 수 없다…중국이 쥔 '반도체 목줄'",
+      "link": "https://www.hankyung.com/article/2026121646241",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:15:31 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-14",
+      "title": "美, 데이터센터에 전력세 매기나",
+      "link": "https://www.hankyung.com/article/2026121646281",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:13:59 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-15",
+      "title": "日, 안보 3문서에 '핵잠 검토' 명시",
+      "link": "https://www.hankyung.com/article/2026121646291",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:13:41 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-16",
+      "title": "'직원 1500명에 AI 맘껏 쓰게 했더니…' CEO가 한숨 쉰 이유",
+      "link": "https://www.hankyung.com/article/2026121646321",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:13:15 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-17",
+      "title": "자문 1건에 1.3억弗…골드만 '잭팟'",
+      "link": "https://www.hankyung.com/article/2026121646301",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:12:51 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-18",
+      "title": "[포토] 러·우크라 전쟁포로 교환",
+      "link": "https://www.hankyung.com/article/2026121646311",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:12:35 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1797417340055-19",
+      "title": "[단독] '차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단'",
+      "link": "https://www.hankyung.com/article/2026121646421",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Wed, 16 Dec 2026 18:09:35 +0900",
+      "summary": null
+    },
+    {
+      "id": "조선일보-1797417340403-5",
+      "title": "반도체 ‘결함’ 활용해 정보 4배 저장… 카이스트, 초미세 메모리 소자 개발",
+      "link": "https://www.chosun.com/economy/science/2026/12/16/HA2DGM3DGAZWEMJVGRSTCODCMI/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:45:00 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 09:09:20 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-3",
-      "title": "‘韓 인터넷 개척자’ 전길남 등 6명 대한민국 과학기술 유공자 지정",
-      "link": "https://www.chosun.com/economy/science/2026/12/16/RA5R4LNTP5GXHKIQWW7DGLTJ34/",
+      "id": "조선일보-1797417340403-6",
+      "title": "“5년내 새 성장동력 만들지 못하면 韓 60년 성장 신화 다 사라질수도”",
+      "link": "https://www.chosun.com/economy/industry-company/2026/12/16/SV7G5TJVGRDFVDIYOLJDJT3STU/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:42:00 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 09:08:33 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-4",
-      "title": "입주일보다 8주 먼저 계약 요청하면 요금 8.8% 할인",
-      "link": "https://www.chosun.com/economy/2026/12/16/P4U7CXVN4BAV7JNKPJCPEEHANE/",
+      "id": "조선일보-1797417340403-10",
+      "title": "與 메가성장특위 넘겨받은 송영길 “李정부 정책, 속도감 있게 추진”",
+      "link": "https://www.chosun.com/economy/economy_general/2026/12/16/MU4DAYJZGRRTAYTBGIYWCOJQGE/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:37:00 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 08:52:31 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-5",
-      "title": "불황에도 강한 시니어 돌봄 시설 창업 노하우 소개",
-      "link": "https://www.chosun.com/economy/2026/12/16/5VHB6S6TDJD5ZPO2XTD4DAS2GM/",
+      "id": "조선일보-1797417340403-11",
+      "title": "밀가루 제로, 영광 찰보리와 팥으로 만든 53㎉ 저당 찰보리빵 1개 400원 특가",
+      "link": "https://www.chosun.com/economy/startup_story/2026/10/02/Z4SNWLUS65GORIW6GM7VMDSZ6E/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:37:00 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 08:50:59 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-6",
-      "title": "평택 물류센터에 발목 잡힌 포스코이앤씨, 2000억원대 채무 떠안았는데 팔리지 않아",
-      "link": "https://www.chosun.com/economy/2026/12/16/GXT5NKDIVBH4VBUOGQ6ZWWWKPA/",
+      "id": "조선일보-1797417340403-12",
+      "title": "위메이드 노조, 현 경영진·네오펄스에 “고용 안정 보장해야”",
+      "link": "https://www.chosun.com/economy/tech_it/2026/12/16/GBRDIMJVMZRDCMTFMRQWIMRXMU/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:37:00 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 08:48:48 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-7",
-      "title": "대전·울주·송도… 반려견과 한달살기 해볼까",
-      "link": "https://www.chosun.com/economy/2026/12/16/ENWYA7OK35DFHGWJZPQSZJ7IDA/",
+      "id": "조선일보-1797417340403-13",
+      "title": "증권사 유동성 규제 23곳서 49곳으로 확대…중소형사 5년간 단계 적용",
+      "link": "https://www.chosun.com/economy/stock-finance/2026/12/16/GE2DGMJYGQ3WKOJTMUZWGMZXG4/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:37:00 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 08:46:07 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-8",
-      "title": "“GTX-D 실현성 가장 높아”… 개통 땐 부천~강남 18분",
-      "link": "https://www.chosun.com/economy/2026/12/16/ZJQGFTQ6DRH2BMB4MVAPDK3NOI/",
+      "id": "조선일보-1797417340403-14",
+      "title": "HS화성, 창립 68주년 브랜딩북 ‘어울려 이룬 삶’ 출간",
+      "link": "https://www.chosun.com/economy/realty/realestate_news/2026/12/16/GNQWMNBUG5TGEOBSMZSDMNJSHA/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:37:00 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 08:41:42 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-9",
-      "title": "퇴직연금 사업자 평가… 삼성증권, 상위 20%에 선정",
-      "link": "https://www.chosun.com/economy/economy_general/2026/12/16/OIEIULZEF5DDNFMHRZYOU2QEJ4/",
+      "id": "조선일보-1797417340403-4",
+      "title": "세금 폭탄에 이자 폭탄까지... 내 지갑 털어가는 ‘나쁜 고금리’",
+      "link": "https://www.chosun.com/economy/economy_general/2026/12/16/NABBGCYVERATLJ7MKI3OFWNLHM/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:36:00 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 08:01:32 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-10",
-      "title": "해외 결제 시 무조건 3.5% 할인… 직구·구매 대행에도 적용",
-      "link": "https://www.chosun.com/economy/economy_general/2026/12/16/2YNDTAV4E5FENKSBRCID2JYWGA/",
+      "id": "조선일보-1797417340403-7",
+      "title": "혹평받는 ‘모두의 AI’... “수능 수학 22점” 글도 올라와",
+      "link": "https://www.chosun.com/economy/tech_it/2026/12/16/7EBDUWYFWNG5FCOP5X4NJXP4TA/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:36:00 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 08:00:00 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-11",
-      "title": "분담금만 수억원 아파트 재건축… 분양 신청 전 노후 자금 흐름 살펴야",
-      "link": "https://www.chosun.com/economy/economy_general/2026/12/16/P5NNWZQHKFGABAO45FDZTW6LWY/",
+      "id": "조선일보-1797417340403-9",
+      "title": "“해외 AI 성능의 90%”라더니…‘모두의 AI’ 성능 논란 확산",
+      "link": "https://www.chosun.com/economy/tech_it/2026/12/16/TZONFZ4KKBD3XA4DOGAF3KKL4Y/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:36:00 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 08:00:00 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-12",
-      "title": "증권사 6곳 중 5곳 소비자 보호 ‘미흡’",
-      "link": "https://www.chosun.com/economy/economy_general/2026/12/16/YPRTEGGHJVAXZOS6FTEO3VTB4Y/",
+      "id": "조선일보-1797417340403-8",
+      "title": "“이젠 ‘배민’으로 불러주세요” 우아한형제들 사명 바꾼다",
+      "link": "https://www.chosun.com/economy/market_trend/2026/12/16/UQRQVYOUM5FLXFMTEEWLV4WPWM/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:35:00 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 07:37:53 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-13",
-      "title": "코스닥 ‘홀짝 공식’ 내년에도 통할까",
-      "link": "https://www.chosun.com/economy/stock-finance/2026/12/16/3PKWK4W4YJE3BIH3QXVLQD4AGI/",
+      "id": "조선일보-1797417340403-3",
+      "title": "연 4%대 예금금리 경쟁 불붙었다… 지방은행·저축은행 맞불",
+      "link": "https://www.chosun.com/economy/economy_general/2026/12/16/O7HL2EPTRBDWXIRHPEC3JCV3YQ/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:35:00 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 00:20:50 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1797356345841-14",
-      "title": "국내복귀계좌 잔고, 5개월 새 1조원 증발",
-      "link": "https://www.chosun.com/economy/money/2026/12/16/UH2UFJSFHJFNJKUNCAYMYQ3GYM/",
+      "id": "조선일보-1797417340403-1",
+      "title": "巨富 월도프가 반하고, 정주영이 감탄한 사람들 공통점",
+      "link": "https://www.chosun.com/economy/economy_general/2026/12/16/FVBIZX2PEJF37KJRWKIBFDNORU/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 15:35:00 +0000",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-2",
-      "title": "테슬라의 새로운 성장 동력…스페이스X의 주가 반등 분수령은?[박신영의 개장전 요것만]",
-      "link": "https://www.hankyung.com/article/202612162246i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Wed, 16 Dec 2026 00:21:43 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-3",
-      "title": "[포토] 한화생명 '사람 살리는 금융' 동참",
-      "link": "https://www.hankyung.com/article/2026121518311",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Wed, 16 Dec 2026 00:11:22 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-4",
-      "title": "[오늘의 운세] 2026년 12월 16일 오행별 행운의 컬러",
-      "link": "https://www.hankyung.com/article/2026120728317",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Wed, 16 Dec 2026 00:00:05 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-5",
-      "title": "[오늘의 운세] 오늘 뭐 먹지?…12월 16일 띠별 추천 점심메뉴",
-      "link": "https://www.hankyung.com/article/2026120727387",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Wed, 16 Dec 2026 00:00:05 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-6",
-      "title": "[오늘의 운세] 12월 16일 띠별 운세",
-      "link": "https://www.hankyung.com/article/2026120728087",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Wed, 16 Dec 2026 00:00:04 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-7",
-      "title": "[오늘의 운세] 2026년 12월 16일 별자리 운세",
-      "link": "https://www.hankyung.com/article/2026120727697",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Wed, 16 Dec 2026 00:00:03 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-8",
-      "title": "\"유가 내려도 인플레 안 잡히네\"…11월 美근원생산자물가 4.9%↑",
-      "link": "https://www.hankyung.com/article/202612152230i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 23:21:05 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-9",
-      "title": "美 생산자물가 5개월만에 하락세…전월 대비 0.1% 내려",
-      "link": "https://www.hankyung.com/article/202612152218i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 23:02:41 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-10",
-      "title": "[속보] 美 11월 생산자물가 전년대비 5.7%↑…시장 예상치 하회",
-      "link": "https://www.hankyung.com/article/2026121522257",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 22:53:15 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-11",
-      "title": "한국인들도 '이젠 안 가요' 맘 변했다…파리에 무슨 일이",
-      "link": "https://www.hankyung.com/article/2026121522247",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 22:52:03 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-12",
-      "title": "샤워실에 펜이 왜?…소름 돋는 70대 청소부에 명문대 뒤집혔다",
-      "link": "https://www.hankyung.com/article/2026121522107",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 22:50:50 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-13",
-      "title": "\"스쿨존 횡단보도였는데\"…길 건너던 초등생, 통근버스에 참변",
-      "link": "https://www.hankyung.com/article/2026121522127",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 22:28:25 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-14",
-      "title": "테슬라, EU서 자율주행 돌파구…27개 회원국서 핸즈프리 승인",
-      "link": "https://www.hankyung.com/article/202612152207i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 22:21:54 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-15",
-      "title": "'여기가 정말 청계천이야?'…서울 한복판에 펼쳐진 풍경",
-      "link": "https://www.hankyung.com/article/202612152003i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 22:12:16 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-16",
-      "title": "\"中기업, 美데이터센터도 못쓰게 해야\"…對中 통제수위 높이는 美의회",
-      "link": "https://www.hankyung.com/article/202612152164i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 22:07:39 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-17",
-      "title": "15분 보는데 3만6000원…관람료 껑충 뛰는 '이 그림'",
-      "link": "https://www.hankyung.com/article/2026121521997",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 22:00:38 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-18",
-      "title": "'악명 높은 침체 신호' 가동 직전…'무서운 경고' 나왔다 [분석+]",
-      "link": "https://www.hankyung.com/article/2026121512286",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 22:00:02 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1797356345572-19",
-      "title": "유재석 15년 연속 올해의 예능인 1위…절반이 뽑았다",
-      "link": "https://www.hankyung.com/article/2026121521987",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Tue, 15 Dec 2026 21:53:54 +0900",
+      "publishedAt": "Tue, 15 Dec 2026 18:00:00 +0000",
       "summary": null
     }
   ]
