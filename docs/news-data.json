@@ -1,319 +1,319 @@
 {
-  "lastUpdated": "2027-01-01T04:39:26.565Z",
+  "lastUpdated": "2027-01-02T04:03:35.777Z",
   "articles": [
     {
-      "id": "조선일보-1798778363961-1",
-      "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
-      "link": "https://www.chosun.com/economy/tech_it/2027/01/01/YG4FQSEPLRGTVDHMCVMQGTTHKE/",
+      "id": "한국경제신문-1798862613220-0",
+      "title": "[속보] 이란 원자력청 \"포르도 핵시설 공격 받아\" [현지 매체]",
+      "link": "https://www.hankyung.com/article/2027010258807",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 12:16:40 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-1",
+      "title": "SK스페셜티·후성 합쳐도 中 한 곳에 밀린다…반도체 가스의 역습",
+      "link": "https://www.hankyung.com/article/202701015384i",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 12:00:03 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-2",
+      "title": "\"어릴 때 보던 해리포터인데\"…3040 지갑 열게 한 마법 [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202612312611i",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 12:00:02 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-3",
+      "title": "현대家 며느리 된 뒤 방송 떠나더니…노현정 20년 만에 KBS 출연",
+      "link": "https://www.hankyung.com/article/2027010258637",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 11:55:20 +0900",
+      "summary": null
+    },
+    {
+      "id": "조선일보-1798862613503-3",
+      "title": "겨울마다 집 하수구 냄새에 시달리던 고시생, 번뜩 떠올린 인생 아이디어",
+      "link": "https://www.chosun.com/economy/startup_story/2022/07/18/JNJA3E2S7BCOJK7OLXVPLPMB4A/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 04:28:36 +0000",
+      "publishedAt": "Sat, 02 Jan 2027 02:50:00 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1798778363961-2",
-      "title": "정용진, 트럼프 신년맞이 행사 참석… 美 정·재계 인사들과 교류",
-      "link": "https://www.chosun.com/economy/market_trend/2027/01/01/MI4TKNRXGFRTQZBWMQ4DEOLBMY/",
+      "id": "한국경제신문-1798862613220-4",
+      "title": "[속보] 이란 매체 \"사이드 잘릴리 전 핵협상 대표, 공습에 사망\"",
+      "link": "https://www.hankyung.com/article/2027010258587",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 11:48:07 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-5",
+      "title": "복권 팔아 미래 유니콘 키운다…中의 달라진 인재 투자법 [차이나 워치]",
+      "link": "https://www.hankyung.com/article/202701025852i",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 11:42:51 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-6",
+      "title": "공격설에만 7% 뛰었는데 실제 이란 공습까지…국제유가 '비상'",
+      "link": "https://www.hankyung.com/article/2027010258417",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 11:38:48 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-7",
+      "title": "[속보] 트럼프 \"이란 최고지도자·혁수대 수장 사망 가능성 50~70%\"",
+      "link": "https://www.hankyung.com/article/2027010258467",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 11:32:07 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-8",
+      "title": "\"기밀 해제했으니 확인하라\"는 트럼프…美 상원 중진도 \"모른다\"",
+      "link": "https://www.hankyung.com/article/2027010258267",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 11:23:43 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-9",
+      "title": "'신중론' 말하다 갑자기 참수작전 돌아선 아이젠코트…트럼프 주도한 정황 [이상은의 워싱턴나우]",
+      "link": "https://www.hankyung.com/article/202701025831i",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 11:15:11 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-10",
+      "title": "'신중론' 말하더니 갑자기 참수작전? 아이젠코트 속내는 [워싱턴나우+]",
+      "link": "https://www.hankyung.com/article/202701025786i",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 11:13:56 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-11",
+      "title": "[속보] 사우디 \"이란이 쏜 탄도미사일 5발 요격\" [AFP]",
+      "link": "https://www.hankyung.com/article/2027010258247",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 11:04:12 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-12",
+      "title": "[속보] 트럼프 \"이란 공격 끝나려면 멀었다…필요시 B-2 투입\"",
+      "link": "https://www.hankyung.com/article/2027010258177",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 10:58:28 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-13",
+      "title": "[속보] 트럼프 \"이란 곡괭이산 타격 가능성 매우 크다\" [폭스뉴스]",
+      "link": "https://www.hankyung.com/article/2027010258167",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 10:58:04 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-14",
+      "title": "'모든 폭탄의 어머니' 쐈다…이란에 10톤급 폭탄 투하",
+      "link": "https://www.hankyung.com/article/2027010257997",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 10:53:35 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-15",
+      "title": "BCA리서치 \"미국과 이란, 선 넘지 않으면 시장 영향은 미미할 것\"",
+      "link": "https://www.hankyung.com/article/202701025807i",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 10:51:25 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-16",
+      "title": "[속보] 트럼프, 한국 시간 2일 밤 11시에 이란 전쟁 기자회견",
+      "link": "https://www.hankyung.com/article/202701025798i",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 10:45:00 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-17",
+      "title": "[속보] 트럼프 \"이란 공습 매우 성공적\"…오늘 밤 11시 기자회견",
+      "link": "https://www.hankyung.com/article/2027010257917",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 10:38:52 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-18",
+      "title": "[속보] \"쿠웨이트서 사이렌 울려\" [로이터]",
+      "link": "https://www.hankyung.com/article/2027010257887",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 10:37:55 +0900",
+      "summary": null
+    },
+    {
+      "id": "한국경제신문-1798862613220-19",
+      "title": "겨우 살아나던 중동산 LNG 수출…美 재공습에 또 위기",
+      "link": "https://www.hankyung.com/article/202701025779i",
+      "source": "한국경제신문",
+      "category": "경제",
+      "publishedAt": "Sat, 02 Jan 2027 10:37:03 +0900",
+      "summary": null
+    },
+    {
+      "id": "조선일보-1798862613503-7",
+      "title": "中 부동산 위기 상징 헝다부동산 파산… 신고 채권액 240조원",
+      "link": "https://www.chosun.com/economy/industry-company/2027/01/02/C3PKSIVYC5FWZEBW2SZR2XPGH4/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 04:26:04 +0000",
+      "publishedAt": "Sat, 02 Jan 2027 01:33:30 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1798778363961-0",
-      "title": "농협 600%, 신한銀 520%... 이자 장사로 ‘성과급 파티’",
-      "link": "https://www.chosun.com/economy/stock-finance/2027/01/01/5GQKBOKFQFEX7PXUD53QT5YHJA/",
+      "id": "조선일보-1798862613503-4",
+      "title": "中 전기차 시승하다 울어버린 獨 자동차 유튜버, 이유 들어보니",
+      "link": "https://www.chosun.com/economy/auto/2027/01/02/BCWUI5UVKZH3NN3V3W4REH5VR4/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 04:15:37 +0000",
+      "publishedAt": "Sat, 02 Jan 2027 01:02:58 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1798778363961-3",
-      "title": "새해에는 외계인 찾을 수 있을까? ‘공장 배출 가스’부터 레이저 통신까지 추적",
-      "link": "https://www.chosun.com/economy/science/2027/01/01/33EJ3URA2JGKZDQLNOQJED2PCM/",
+      "id": "조선일보-1798862613503-1",
+      "title": "북한 해커가 한국을 타깃 삼는 ‘두 가지 목적’",
+      "link": "https://www.chosun.com/economy/tech_it/2027/01/02/7OSSG2WUIFA3NDRCOJMYIJWHGY/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 03:51:14 +0000",
+      "publishedAt": "Sat, 02 Jan 2027 00:53:23 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1798778363961-7",
-      "title": "강신철 국방장관, 새해 첫날 KF-21 지휘비행… 군 대비태세 점검",
-      "link": "https://www.chosun.com/economy/economy_general/2027/01/01/MM3TSNTCGYZTCOJQMYZDMMZYGE/",
+      "id": "조선일보-1798862613503-2",
+      "title": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어”",
+      "link": "https://www.chosun.com/economy/stock-finance/2027/01/02/OURKWDTBBREKZEOEANMF7AYNXE/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 03:37:00 +0000",
+      "publishedAt": "Sat, 02 Jan 2027 00:40:23 +0000",
       "summary": null
     },
     {
-      "id": "한국경제신문-1798778363564-0",
-      "title": "\"대장암 갈 뻔했다\"…유세윤 배에서 나온 '이것' [건강!톡]",
-      "link": "https://www.hankyung.com/article/2027010149237",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 12:35:37 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-1",
-      "title": "李 대통령, 새해 첫날 현충원 참배…떡국 조찬하며 덕담",
-      "link": "https://www.hankyung.com/article/2027010149467",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 12:24:57 +0900",
-      "summary": null
-    },
-    {
-      "id": "조선일보-1798778363961-4",
-      "title": "세계 부자 1위 머스크, 젠슨 황 16위, 이재용 95위",
-      "link": "https://www.chosun.com/economy/industry-company/2027/01/01/2T226237YFDLBEKO6UUPXDBQYQ/",
+      "id": "조선일보-1798862613503-5",
+      "title": "주유소 휘발윳값 33주째 하락… 경유도 10달 만에 1700원대 진입",
+      "link": "https://www.chosun.com/economy/industry-company/2027/01/02/PB4WGLNKBNDSZDFOBLKNS2TWLI/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 03:23:35 +0000",
+      "publishedAt": "Sat, 02 Jan 2027 00:34:51 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1798778363961-8",
-      "title": "8일부터 브레이크 없는 픽시자전거 운행 금지… 고향사랑기부 세제 혜택 확대",
-      "link": "https://www.chosun.com/economy/economy_general/2027/01/01/MZSTAYJUGFSTQODFMQYDSODDG4/",
+      "id": "조선일보-1798862613503-6",
+      "title": "‘30분 주사가 1~2분으로’…피하주사 항암제가 건보 문턱 넘는다",
+      "link": "https://www.chosun.com/economy/science/2027/01/02/6VQLGH5HWNDK7FS7EA43OLJ7TI/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 03:23:09 +0000",
+      "publishedAt": "Sat, 02 Jan 2027 00:00:00 +0000",
       "summary": null
     },
     {
-      "id": "한국경제신문-1798778363564-2",
-      "title": "새해부터 전국 편의점 발칵 뒤집혔다…12년 전 무슨 일이 [권용훈의 유통史]",
-      "link": "https://www.hankyung.com/article/202701014843i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 12:00:02 +0900",
-      "summary": null
-    },
-    {
-      "id": "조선일보-1798778363961-10",
-      "title": "배곧신도시 한복판 59㎡ 풀옵션 단기임대…복층·투룸에 조망 좋아",
-      "link": "https://www.chosun.com/economy/realty/2027/01/01/GQ2TGYZTMVRTSMBZGA4GEN3DG4/",
+      "id": "조선일보-1798862613503-8",
+      "title": "시흥 배곧신도시 59㎡ 단기임대…풀옵션·1주 29만원",
+      "link": "https://www.chosun.com/economy/realty/2027/01/02/GNQTOMBZMJTDGNBVGJRGCNJSME/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 02:55:05 +0000",
+      "publishedAt": "Fri, 01 Jan 2027 23:12:26 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1798778363961-9",
-      "title": "서울서 만원으로 해결되는 외식 메뉴는 3개 뿐...고물가에 ‘슬림 다이닝’ 유행 전망",
-      "link": "https://www.chosun.com/economy/economy_general/2027/01/01/YYF7DM72EFAPNEB2BXNEDIN2VI/",
+      "id": "조선일보-1798862613503-9",
+      "title": "\"한성대입구 도보 7분 투룸\"…성북 삼선동 빌라, 주 49만원",
+      "link": "https://www.chosun.com/economy/realty/2027/01/02/GI3WIYLCGIYGMYJQHBSDCNDEHA/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 02:47:16 +0000",
+      "publishedAt": "Fri, 01 Jan 2027 23:02:24 +0000",
       "summary": null
     },
     {
-      "id": "한국경제신문-1798778363564-3",
-      "title": "장동혁 \"8월까지 반드시 임기 채울 것\"…사퇴론 일축",
-      "link": "https://www.hankyung.com/article/2027010148867",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 11:43:04 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-4",
-      "title": "'군인 집안' 에스파 윈터, 새해부터 2억 쾌척한 곳이…",
-      "link": "https://www.hankyung.com/article/2027010148397",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 11:40:22 +0900",
-      "summary": null
-    },
-    {
-      "id": "조선일보-1798778363961-11",
-      "title": "李대통령, 현충원 참배로 새해 시작 …“함께 성장하는 대한민국”",
-      "link": "https://www.chosun.com/economy/economy_general/2027/01/01/MRRTCYTGGAYTMMZYMVRWEZDFHA/",
+      "id": "조선일보-1798862613503-10",
+      "title": "해킹 손실 눈덩이, 사이버 보험은 걸음마… 기업 위험 분산 한계",
+      "link": "https://www.chosun.com/economy/stock-finance/2027/01/02/G4ZTOMBSMNTGEMRQMZQWEZBYHA/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 02:37:14 +0000",
+      "publishedAt": "Fri, 01 Jan 2027 23:00:00 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1798778363961-12",
-      "title": "[2027 신년사] 정재헌 SKT 사장 “통신·AI 결합으로 AI 시장 선점”",
-      "link": "https://www.chosun.com/economy/tech_it/2027/01/01/HE2TGMBQMNRGGNZRGAYTIMDGMY/",
+      "id": "조선일보-1798862613503-12",
+      "title": "대부업도 막힌 저신용자… 年 금리 수천% 불법 사금융으로",
+      "link": "https://www.chosun.com/economy/stock-finance/2027/01/02/G5RTMNTGMFSDAM3DMQYDIMLEGU/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 02:32:56 +0000",
+      "publishedAt": "Fri, 01 Jan 2027 22:00:00 +0000",
       "summary": null
     },
     {
-      "id": "한국경제신문-1798778363564-5",
-      "title": "새해마다 사자성어 꺼낸 최태원…'상득익창' 무슨 뜻? [신정은의 기업인이야기]",
-      "link": "https://www.hankyung.com/article/202701014831i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 11:32:46 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-6",
-      "title": "中서 10여년 만에 메르스 발생…WHO, 확산 가능성 주시",
-      "link": "https://www.hankyung.com/article/202701014910i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 11:32:01 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-7",
-      "title": "트럼프, 한국 콕 집어 언급 \"관세를 무기로 막대한 흑자\"",
-      "link": "https://www.hankyung.com/article/2027010148487",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 11:30:19 +0900",
-      "summary": null
-    },
-    {
-      "id": "조선일보-1798778363961-6",
-      "title": "“새해엔 꼭 살 뺀다” 다이어트 결심 노리는 ‘짝퉁 비만약’",
-      "link": "https://www.chosun.com/economy/science/2027/01/01/IUZFSKETMJEBVLSDDTH2CHYJKE/",
+      "id": "조선일보-1798862613503-0",
+      "title": "[산업X파일] 롱패딩이 드디어 팔린다, 겨울 성수기 뒤늦게 만회?",
+      "link": "https://www.chosun.com/economy/market_trend/2027/01/02/WMGH3SQO3FEJRJQQWAGQOTQASU/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 02:29:27 +0000",
+      "publishedAt": "Fri, 01 Jan 2027 21:00:01 +0000",
       "summary": null
     },
     {
-      "id": "조선일보-1798778363961-5",
-      "title": "드리블하는 테슬라 로봇, 안에 사람 들어있는줄...",
-      "link": "https://www.chosun.com/economy/tech_it/2027/01/01/WJG5QQCS4BHSLPM7VEPBA6NDRM/",
+      "id": "조선일보-1798862613503-13",
+      "title": "1985년 서울대병원서 첫 시험관 아기 탄생… 아시아에서 4번째",
+      "link": "https://www.chosun.com/economy/science/2027/01/02/MVZLFXTPZNEDJCWYRUZ2OKAMCA/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 02:20:09 +0000",
+      "publishedAt": "Fri, 01 Jan 2027 15:48:00 +0000",
       "summary": null
     },
     {
-      "id": "한국경제신문-1798778363564-8",
-      "title": "택시 시장 뒤흔들었던 우버...로보택시 공세에 주가 29% 급락",
-      "link": "https://www.hankyung.com/article/202701014830i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 11:19:32 +0900",
-      "summary": null
-    },
-    {
-      "id": "조선일보-1798778363961-13",
-      "title": "공정위원장 “과징금 상한 선진국 수준으로” “담합, 독과점 집중 감시”",
-      "link": "https://www.chosun.com/economy/economy_general/2027/01/01/O2YI27GFL5EI3F6YHEIVPIBIDU/",
+      "id": "조선일보-1798862613503-11",
+      "title": "우주 데이터센터 구축, 스타트업도 허가 받아",
+      "link": "https://www.chosun.com/economy/tech_it/2027/01/02/TEJKHC5GQNAJJNKPIMZUCYFUYQ/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 02:18:26 +0000",
+      "publishedAt": "Fri, 01 Jan 2027 15:44:00 +0000",
       "summary": null
     },
     {
-      "id": "한국경제신문-1798778363564-9",
-      "title": "'-30%' 엔비디아 곡소리 나는데…\"그래도 사라\"는 까닭",
-      "link": "https://www.hankyung.com/article/2027010148677",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 11:10:17 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-10",
-      "title": "진우스님 “불교, 시민의 고단한 일상에서 함께 울고 웃어야”",
-      "link": "https://www.hankyung.com/article/202701014888i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 11:05:39 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-11",
-      "title": "주식시장에서 발을 빼기 전에 점검할 것들",
-      "link": "https://www.hankyung.com/article/202612313137i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 11:00:02 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-12",
-      "title": "[포토] 양 떼 너머로 떠오른 희망의 태양",
-      "link": "https://www.hankyung.com/article/202701014861i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 10:55:30 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-13",
-      "title": "300년 전부터 인기였던 '미라 구경'…예술의전당에 다시 돌아왔다",
-      "link": "https://www.hankyung.com/article/202612301928i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 10:53:40 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-14",
-      "title": "[속보] 제주 한림항서 어선 화재…진화 중",
-      "link": "https://www.hankyung.com/article/2027010148697",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 10:48:05 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-15",
-      "title": "홍지선 장관 \"공공기관 2차 이전·주택 공급 속도전…민간 공급도 촉진\"",
-      "link": "https://www.hankyung.com/article/202701014858i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 10:46:57 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-16",
-      "title": "4000년전 '점토판'에도 벤처펀드…역사 속 기업가 모습은",
-      "link": "https://www.hankyung.com/article/202701014622i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 10:43:57 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-17",
-      "title": "강유정 “K컬처 성장 혜택 고르게…기초예술 지원 대폭 강화”",
-      "link": "https://www.hankyung.com/article/202701014854i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 10:39:52 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-18",
-      "title": "[단독] 서울대 이메일 이용자 개인정보 유출…대학가 잇단 해킹 '비상'",
-      "link": "https://www.hankyung.com/article/202701014767i",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 10:33:59 +0900",
-      "summary": null
-    },
-    {
-      "id": "한국경제신문-1798778363564-19",
-      "title": "최태원 \"기회 맞물려 더 큰 성장 이끄는 AI 플라이휠 돌려야\"",
-      "link": "https://www.hankyung.com/article/2027010148217",
-      "source": "한국경제신문",
-      "category": "경제",
-      "publishedAt": "Fri, 01 Jan 2027 10:27:02 +0900",
-      "summary": null
-    },
-    {
-      "id": "조선일보-1798778363961-14",
-      "title": "“여행 준비해줘”처럼 한번에 시키지마세요… 교통편은? 숙소는?  잘게 나눠 물어보세요",
-      "link": "https://www.chosun.com/economy/tech_it/2027/01/01/3FWBOPDLVZAOPNCPPRWM7PXARA/",
+      "id": "조선일보-1798862613503-14",
+      "title": "“AI로 근본부터 재설계” “판 바꿔 신시장 개척하라”",
+      "link": "https://www.chosun.com/economy/industry-company/2027/01/02/YMKCH5P7JZASJNBJOSH76R5TTU/",
       "source": "조선일보",
       "category": "경제",
-      "publishedAt": "Thu, 31 Dec 2026 15:35:00 +0000",
+      "publishedAt": "Fri, 01 Jan 2027 15:44:00 +0000",
       "summary": null
     }
   ]
